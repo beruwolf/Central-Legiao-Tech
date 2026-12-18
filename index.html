@@ -109,6 +109,8 @@ footer{color:var(--dim);font-size:13px;padding-bottom:40px}
 .rc li b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rc li i{font-style:normal;color:var(--dim);font-size:13px;grid-column:1}
 .rc li em{font-style:normal;color:var(--dim);font-size:13px;grid-row:1;grid-column:2}
+.rc li b small{font-weight:400;color:var(--dim)}
+.rc li i.oq{color:var(--ink);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .envh{font-size:13px;font-weight:600;color:var(--dim);margin:10px 0 2px}
 .rc li.a7{background:#fff4d1;border-radius:8px;padding-inline:8px;border-top-color:transparent}
 .rc li.a15{background:#ffe0c2;border-radius:8px;padding-inline:8px;border-top-color:transparent}
@@ -211,7 +213,7 @@ function renderRes(){
  el.innerHTML=B.map(([k,tit,un,u])=>{const r=resumo[k];if(!r)return '';
   return `<a class="rc" ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}><h4>${esc(tit)}<span><b>${esc(r.total)}</b> ${esc(un)}</span></h4>
   ${k==='clientes'?'':`<div class="pills">${(r.partes||[]).slice(0,5).map(([n,v])=>`<span>${esc(v)} ${esc(n)}</span>`).join('')}</div>`}
-  <ul>${(r.recentes||[]).map(x=>`<li><b>${esc(x.t)}</b><em>${esc(x.d)}</em><i>${esc(x.s)}</i></li>`).join('')}</ul>${k==='orcamentos'&&r.enviados?.length?`<div class="envh">Enviados aguardando resposta</div><ul>${r.enviados.map(e=>{const n=age(e.iso);return `<li class="${n>=30?'a30':n>=15?'a15':n>=7?'a7':''}"><b>${esc(e.t)}</b><em>${n} ${n==1?'dia':'dias'}</em><i>enviado em ${esc(String(e.iso).slice(8,10)+'/'+String(e.iso).slice(5,7))}</i></li>`}).join('')}</ul>`:''}</a>`}).join('')+(resumo.em?`<div class="resm">Resumo dos apps atualizado em ${esc(String(resumo.em).slice(8,10)+'/'+String(resumo.em).slice(5,7)+' às '+String(resumo.em).slice(11,16))}</div>`:'');
+  <ul>${(r.recentes||[]).map(x=>`<li><b>${esc(x.t)}${x.c?`<small> · ${esc(x.c)}</small>`:''}</b><em>${esc(x.d)}</em>${x.o?`<i class="oq">${esc(x.o)}</i>`:''}<i>${esc(x.s)}</i></li>`).join('')}</ul>${k==='orcamentos'&&r.enviados?.length?`<div class="envh">Enviados aguardando resposta</div><ul>${r.enviados.map(e=>{const n=age(e.iso);return `<li class="${n>=30?'a30':n>=15?'a15':n>=7?'a7':''}"><b>${esc(e.t)}${e.c?`<small> · ${esc(e.c)}</small>`:''}</b><em>${n} ${n==1?'dia':'dias'}</em>${e.o?`<i class="oq">${esc(e.o)}</i>`:''}<i>enviado em ${esc(String(e.iso).slice(8,10)+'/'+String(e.iso).slice(5,7))}</i></li>`}).join('')}</ul>`:''}</a>`}).join('')+(resumo.em?`<div class="resm">Resumo dos apps atualizado em ${esc(String(resumo.em).slice(8,10)+'/'+String(resumo.em).slice(5,7)+' às '+String(resumo.em).slice(11,16))}</div>`:'');
 }
 function render(){
  renderRes();
