@@ -205,7 +205,7 @@ function renderRes(){
  const B=[['orcamentos','Orçamentos','orçamentos',apps['ferramenta']],['clientes','Clientes','clientes',apps['clientes']],['conteudo','Conteúdo','cards',apps['studio']]];
  el.innerHTML=B.map(([k,tit,un,u])=>{const r=resumo[k];if(!r)return '';
   return `<a class="rc" ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}><h4>${esc(tit)}<span><b>${esc(r.total)}</b> ${esc(un)}</span></h4>
-  <div class="pills">${(r.partes||[]).slice(0,5).map(([n,v])=>`<span>${esc(v)} ${esc(n)}</span>`).join('')}</div>
+  ${k==='clientes'?'':`<div class="pills">${(r.partes||[]).slice(0,5).map(([n,v])=>`<span>${esc(v)} ${esc(n)}</span>`).join('')}</div>`}
   <ul>${(r.recentes||[]).map(x=>`<li><b>${esc(x.t)}</b><em>${esc(x.d)}</em><i>${esc(x.s)}</i></li>`).join('')}</ul></a>`}).join('')+(resumo.em?`<div class="resm">Resumo dos apps atualizado em ${esc(String(resumo.em).slice(8,10)+'/'+String(resumo.em).slice(5,7)+' às '+String(resumo.em).slice(11,16))}</div>`:'');
 }
 function render(){
