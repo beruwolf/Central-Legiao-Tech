@@ -23,7 +23,15 @@ for x in sorted(orc,key=lambda y:y['updatedAt'],reverse=True):
   if k in seen: continue
   seen.add(k);rec.append({'t':d.get('cliente') or 'Sem nome','s':d.get('status') or '','d':br(x['updatedAt'])})
   if len(rec)==3: break
-O={'total':len(orc),'partes':[[k,v] for k,v in cnt(oc)],'recentes':rec}
+env=[]
+for x in orc:
+  d=x['data']
+  if d.get('status')!='Enviado': continue
+  ms=int(d.get('atualizado') or 0)
+  dt=(datetime.datetime.fromtimestamp(ms/1000,datetime.timezone.utc)-datetime.timedelta(hours=3)) if ms else datetime.datetime.fromisoformat(x['updatedAt'][:19])
+  env.append({'t':d.get('cliente') or 'Sem nome','iso':dt.strftime('%Y-%m-%d')})
+env.sort(key=lambda e:e['iso'])
+O={'total':len(orc),'partes':[[k,v] for k,v in cnt(oc)],'recentes':rec,'enviados':env}
 # Clientes
 cc=collections.Counter(x['data'].get('etapa') or 'Sem etapa' for x in cli)
 rec=[{'t':x['data'].get('nome'),'s':x['data'].get('etapa') or '','d':br(x['data'].get('ultima',''))} for x in sorted(cli,key=lambda y:y['data'].get('ultima') or '',reverse=True)[:3]]
@@ -34,7 +42,7 @@ kc=collections.Counter(x['data'].get('stage') for x in cards)
 rec=[]
 for x in sorted(cards,key=lambda y:int(y['data'].get('touched') or 0),reverse=True)[:3]:
   t=int(x['data'].get('touched') or 0)/1000
-  dd=datetime.datetime.utcfromtimestamp(t)-datetime.timedelta(hours=3)
+  dd=datetime.datetime.fromtimestamp(t,datetime.timezone.utc)-datetime.timedelta(hours=3)
   rec.append({'t':x['data'].get('title'),'s':nm.get(x['data'].get('stage'),x['data'].get('stage') or ''),'d':dd.strftime('%d/%m')})
 K={'total':len(cards),'partes':[[nm.get(k,k),kc[k]] for k in ['ideia','roteiro','gravar','editar','publicado'] if kc.get(k)],'recentes':rec}
 print(json.dumps({'orcamentos':O,'clientes':C,'conteudo':K,'em':hoje},ensure_ascii=False))

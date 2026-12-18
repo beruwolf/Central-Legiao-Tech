@@ -109,6 +109,10 @@ footer{color:var(--dim);font-size:13px;padding-bottom:40px}
 .rc li b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .rc li i{font-style:normal;color:var(--dim);font-size:13px;grid-column:1}
 .rc li em{font-style:normal;color:var(--dim);font-size:13px;grid-row:1;grid-column:2}
+.envh{font-size:13px;font-weight:600;color:var(--dim);margin:10px 0 2px}
+.rc li.a7{background:#fff4d1;border-radius:8px;padding-inline:8px;border-top-color:transparent}
+.rc li.a15{background:#ffe0c2;border-radius:8px;padding-inline:8px;border-top-color:transparent}
+.rc li.a30{background:#ffd3d8;border-radius:8px;padding-inline:8px;border-top-color:transparent}
 .resm{grid-column:1/-1;color:var(--dim);font-size:13px;margin-top:-4px}
 @media (prefers-reduced-motion:no-preference){.app{transition:transform .15s}.app:hover{transform:translateY(-3px)}}
 </style>
@@ -199,6 +203,7 @@ function match(l,q){return norm([l.t,l.n,l.g,NAME[l.c],host(l.u)].join(' ')).inc
 function navHTML(tag){
  return [['inicio','Início']].concat(CATS.map(c=>[c[0],c[1]])).map(([k,v])=>`<a href="#${k}" ${k===cur?'aria-current="page"':''}>${esc(v)}${tag?`<small>${k==='inicio'?'':inCat(k).length}</small>`:''}</a>`).join('');
 }
+function age(iso){const [y,m,d]=String(iso).split('-').map(Number);if(!y)return 0;const t=new Date();const a=new Date(y,m-1,d),b=new Date(t.getFullYear(),t.getMonth(),t.getDate());return Math.max(0,Math.round((b-a)/864e5))}
 function renderRes(){
  const el=$('res');if(!resumo){el.innerHTML='';return}
  const apps=Object.fromEntries(links.filter(l=>l.c==='apps').map(l=>[l.t.split(' ')[0].toLowerCase(),safe(l.u)]));
@@ -206,7 +211,7 @@ function renderRes(){
  el.innerHTML=B.map(([k,tit,un,u])=>{const r=resumo[k];if(!r)return '';
   return `<a class="rc" ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}><h4>${esc(tit)}<span><b>${esc(r.total)}</b> ${esc(un)}</span></h4>
   ${k==='clientes'?'':`<div class="pills">${(r.partes||[]).slice(0,5).map(([n,v])=>`<span>${esc(v)} ${esc(n)}</span>`).join('')}</div>`}
-  <ul>${(r.recentes||[]).map(x=>`<li><b>${esc(x.t)}</b><em>${esc(x.d)}</em><i>${esc(x.s)}</i></li>`).join('')}</ul></a>`}).join('')+(resumo.em?`<div class="resm">Resumo dos apps atualizado em ${esc(String(resumo.em).slice(8,10)+'/'+String(resumo.em).slice(5,7)+' às '+String(resumo.em).slice(11,16))}</div>`:'');
+  <ul>${(r.recentes||[]).map(x=>`<li><b>${esc(x.t)}</b><em>${esc(x.d)}</em><i>${esc(x.s)}</i></li>`).join('')}</ul>${k==='orcamentos'&&r.enviados?.length?`<div class="envh">Enviados aguardando resposta</div><ul>${r.enviados.map(e=>{const n=age(e.iso);return `<li class="${n>=30?'a30':n>=15?'a15':n>=7?'a7':''}"><b>${esc(e.t)}</b><em>${n} ${n==1?'dia':'dias'}</em><i>enviado em ${esc(String(e.iso).slice(8,10)+'/'+String(e.iso).slice(5,7))}</i></li>`}).join('')}</ul>`:''}</a>`}).join('')+(resumo.em?`<div class="resm">Resumo dos apps atualizado em ${esc(String(resumo.em).slice(8,10)+'/'+String(resumo.em).slice(5,7)+' às '+String(resumo.em).slice(11,16))}</div>`:'');
 }
 function render(){
  renderRes();
