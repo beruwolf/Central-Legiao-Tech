@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Central Legião Tech</title>
-<meta name="claude:search" content="Central de links da Legião Tech: um painel que reúne os apps da equipe, produtos de automação residencial, apresentações, calculadoras, fornecedores, planilhas de gestão e materiais de estudo. A pessoa busca dentro de cada categoria, filtra por grupo, copia links para enviar a clientes, marca favoritos e adiciona ou edita links. Fundo claro com atalhos grandes para os apps, menu lateral de categorias e cartões de links, como uma página inicial ou um launcher de favoritos.">
+<meta name="claude:search" content="Central de links da Legião Tech: um painel que reúne os apps da equipe, produtos de automação residencial, apresentações, calculadoras, fornecedores, planilhas de gestão e materiais de estudo. A pessoa busca dentro de cada categoria, filtra por grupo, copia links para enviar a clientes, marca favoritos e adiciona ou edita links. Fundo claro com atalhos grandes para os apps, menu lateral de categorias e cartões de links, com um resumo recente de orçamentos, clientes e conteúdo, como uma página inicial ou um launcher de favoritos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -96,6 +96,20 @@ label textarea{height:80px;padding:10px 12px}
 footer{color:var(--dim);font-size:13px;padding-bottom:40px}
 .legend{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
 .legend i{display:inline-block;margin:0 6px 0 0;vertical-align:middle}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:18px}
+@media(max-width:860px){.res{grid-template-columns:minmax(0,1fr)}}
+.rc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:0 1px 3px #0f1f330f;text-decoration:none;display:block}
+.rc:hover{border-color:#9fb4cc}
+.rc h4{margin:0;font-size:15px;color:var(--dim);font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.rc h4 b{color:var(--ink);font-size:22px;line-height:1}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}
+.pills span{font-size:13px;background:var(--bg3);border-radius:99px;padding:2px 9px;color:var(--ink)}
+.rc ul{list-style:none;margin:0;padding:0}
+.rc li{border-top:1px solid var(--line);padding:6px 0;font-size:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}
+.rc li b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rc li i{font-style:normal;color:var(--dim);font-size:13px;grid-column:1}
+.rc li em{font-style:normal;color:var(--dim);font-size:13px;grid-row:1;grid-column:2}
+.resm{grid-column:1/-1;color:var(--dim);font-size:13px;margin-top:-4px}
 @media (prefers-reduced-motion:no-preference){.app{transition:transform .15s}.app:hover{transform:translateY(-3px)}}
 </style>
 </head>
@@ -104,7 +118,7 @@ footer{color:var(--dim);font-size:13px;padding-bottom:40px}
   <h1><a href="#inicio">Central Legião Tech</a></h1>
   <button class="btn pri" id="add" type="button">+ Novo link</button>
 </header>
-<div class="wrap"><div class="apps" id="apps"></div></div>
+<div class="wrap"><div class="apps" id="apps"></div><div class="res" id="res" aria-label="Resumo recente"></div></div>
 <div class="bar"><div class="wrap">
   <div class="sbox">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -159,7 +173,7 @@ const safe=u=>/^https?:\/\//i.test(u||'')?u:'';
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return ''}};
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const route=()=>{const h=location.hash.slice(1);return NAME[h]&&h!=='apps'?h:'inicio'};
-let links=[],db=null,cur=route(),grp='',editing=null,lastDel=null,tt=null,loaded=false;
+let resumo=null,links=[],db=null,cur=route(),grp='',editing=null,lastDel=null,tt=null,loaded=false;
 
 const stOf=l=>!safe(l.u)?'semlink':(l.st||'');
 const stLabel=s=>({ok:'Funcionando',quebrado:'Quebrado',atencao:'Precisa de atenção',semlink:'Sem link'}[s]||'Não verificado');
@@ -185,7 +199,17 @@ function match(l,q){return norm([l.t,l.n,l.g,NAME[l.c],host(l.u)].join(' ')).inc
 function navHTML(tag){
  return [['inicio','Início']].concat(CATS.map(c=>[c[0],c[1]])).map(([k,v])=>`<a href="#${k}" ${k===cur?'aria-current="page"':''}>${esc(v)}${tag?`<small>${k==='inicio'?'':inCat(k).length}</small>`:''}</a>`).join('');
 }
+function renderRes(){
+ const el=$('res');if(!resumo){el.innerHTML='';return}
+ const apps=Object.fromEntries(links.filter(l=>l.c==='apps').map(l=>[l.t.split(' ')[0].toLowerCase(),safe(l.u)]));
+ const B=[['orcamentos','Orçamentos','orçamentos',apps['ferramenta']],['clientes','Clientes','clientes',apps['clientes']],['conteudo','Conteúdo','cards',apps['studio']]];
+ el.innerHTML=B.map(([k,tit,un,u])=>{const r=resumo[k];if(!r)return '';
+  return `<a class="rc" ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}><h4>${esc(tit)}<span><b>${esc(r.total)}</b> ${esc(un)}</span></h4>
+  <div class="pills">${(r.partes||[]).slice(0,5).map(([n,v])=>`<span>${esc(v)} ${esc(n)}</span>`).join('')}</div>
+  <ul>${(r.recentes||[]).map(x=>`<li><b>${esc(x.t)}</b><em>${esc(x.d)}</em><i>${esc(x.s)}</i></li>`).join('')}</ul></a>`}).join('')+(resumo.em?`<div class="resm">Resumo dos apps atualizado em ${esc(String(resumo.em).slice(8,10)+'/'+String(resumo.em).slice(5,7)+' às '+String(resumo.em).slice(11,16))}</div>`:'');
+}
 function render(){
+ renderRes();
  const raw=$('q').value.trim(),q=norm(raw);
  $('qx').style.display=raw?'block':'none';
  $('q').placeholder=cur==='inicio'?'Buscar em tudo…':'Buscar em '+NAME[cur]+'…';
@@ -279,6 +303,7 @@ const timer=setTimeout(()=>{if(!loaded)$('main').innerHTML='<p class="empty">Nã
 (async()=>{
  db=await window.claude?.use?.('db');
  if(!db){clearTimeout(timer);$('main').innerHTML='<p class="empty">Entre na sua conta do Claude para ver e editar os links.</p>';return}
+ db.collection('resumo').onSnapshot(s=>{const d=s.docs.find(x=>x.id==='atual');resumo=d?d.data():null;renderRes()},()=>{});
  db.collection('links').onSnapshot(s=>{clearTimeout(timer);loaded=true;links=s.docs.map(d=>({id:d.id,...d.data()}));render()},err=>{clearTimeout(timer);$('main').innerHTML='<p class="empty">Erro ao carregar: '+esc(err?.message||err)+'</p>'});
 })();
 }
