@@ -25,18 +25,16 @@ def oque(d):
   tp=TIPO.get(d.get('tipo'),'')
   return ' · '.join(x for x in [tp,t] if x)
 def cid(d): return (d.get('cidade') or '').strip().strip('()').strip()
-rec=[]
-for x in sorted(orc,key=lambda y:y['updatedAt'],reverse=True)[:4]:
-  d=x['data'];rec.append({'t':d.get('cliente') or 'Sem nome','c':cid(d),'o':oque(d),'s':d.get('status') or '','d':br(x['updatedAt'])})
-env=[]
-for x in orc:
-  d=x['data']
-  if d.get('status')!='Enviado': continue
-  ms=int(d.get('atualizado') or 0)
+def envio(x):
+  d=x['data'];ms=int(d.get('atualizado') or 0)
   dt=(datetime.datetime.fromtimestamp(ms/1000,datetime.timezone.utc)-datetime.timedelta(hours=3)) if ms else datetime.datetime.fromisoformat(x['updatedAt'][:19])
-  env.append({'t':d.get('cliente') or 'Sem nome','c':cid(d),'o':oque(d),'iso':dt.strftime('%Y-%m-%d')})
-env.sort(key=lambda e:e['iso'])
-O={'total':len(orc),'partes':[[k,v] for k,v in cnt(oc)],'recentes':rec,'enviados':env}
+  return dt.strftime('%Y-%m-%d')
+rec=[]
+for x in sorted(orc,key=lambda y:y['updatedAt'],reverse=True)[:3]:
+  d=x['data'];it={'t':d.get('cliente') or 'Sem nome','c':cid(d),'o':oque(d),'s':d.get('status') or '','d':br(x['updatedAt'])}
+  if it['s']=='Enviado': it['iso']=envio(x)
+  rec.append(it)
+O={'total':len(orc),'partes':[[k,v] for k,v in cnt(oc)],'recentes':rec}
 # Clientes
 cc=collections.Counter(x['data'].get('etapa') or 'Sem etapa' for x in cli)
 rec=[{'t':x['data'].get('nome'),'s':x['data'].get('etapa') or '','d':br(x['data'].get('ultima',''))} for x in sorted(cli,key=lambda y:y['data'].get('ultima') or '',reverse=True)[:3]]
