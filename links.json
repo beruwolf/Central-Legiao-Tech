@@ -1,0 +1,701 @@
+[
+ {
+  "t": "Ferramenta orçamental",
+  "u": "https://claude.ai/artifact/ShG929MpUm2EabEMpren79",
+  "c": "apps",
+  "g": "",
+  "n": "Orçamentos",
+  "fav": true,
+  "o": 1
+ },
+ {
+  "t": "Clientes Legião Tech",
+  "u": "https://claude.ai/artifact/JCMoqekZz9KeYt28QCMMUd",
+  "c": "apps",
+  "g": "",
+  "n": "Clientes",
+  "fav": true,
+  "o": 2
+ },
+ {
+  "t": "Catálogo QA 2026",
+  "u": "https://legiao-tech-catalogo-qa-2026.henriquerrangel.chatgpt.site/",
+  "c": "apps",
+  "g": "",
+  "n": "Catálogo",
+  "fav": true,
+  "o": 3
+ },
+ {
+  "t": "Studio de conteúdo",
+  "u": "https://claude.ai/artifact/HyE8N77xiB6EKVSRhvsRKA",
+  "c": "apps",
+  "g": "",
+  "n": "Conteúdo",
+  "fav": true,
+  "o": 4
+ },
+ {
+  "t": "Hub Zigbee T1",
+  "u": "https://pt.aliexpress.com/item/1005006340251477.html",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Hub Zigbee X5",
+  "u": "https://s.click.aliexpress.com/e/_c3Q8GlOB",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Hub Zigbee longo alcance QA",
+  "u": "https://store.queroautomacao.com.br/wp-content/uploads/2025/04/15344403588-qagp3.png",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "Quero Automação. O link é só a foto do produto"
+ },
+ {
+  "t": "Hub Zigbee M6 PRO (Wi-Fi e cabeado)",
+  "u": "",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": ""
+ },
+ {
+  "t": "Hub Zigbee 3 antenas (testar)",
+  "u": "https://s.click.aliexpress.com/e/_c3TIyvZN",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Ref. gesso hub Zigbee",
+  "u": "",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": ""
+ },
+ {
+  "t": "Controladora Zigbee pequena",
+  "u": "https://pt.aliexpress.com/item/1005004682932824.html",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Controladora Zigbee parecida com a da QA",
+  "u": "https://pt.aliexpress.com/item/1005006283956318.html",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Módulo cabeado 6 canais",
+  "u": "https://s.click.aliexpress.com/e/_c4F1kiWB",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Home Assistant Green",
+  "u": "https://www.mercadolivre.com.br/para-home-assistant-green-o-mais-facil-e-mais-focado-na-pri/p/MLB2026173031?pdp_filters=item_id%3AMLB4747585733",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "iTach Flex IP Global Caché com fonte",
+  "u": "",
+  "c": "produtos",
+  "g": "Zigbee: hubs e controladoras",
+  "n": ""
+ },
+ {
+  "t": "Controle IR+RF Wi-Fi compatível EMTECO",
+  "u": "https://produto.mercadolivre.com.br/MLB-2613258776-hub-ir-rf-wifi-tuya-alexa-google-automaco-controle-tudo-_JM",
+  "c": "produtos",
+  "g": "Controle IR/RF",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Controle IR + sensor de temperatura Wi-Fi",
+  "u": "https://www.mercadolivre.com.br/controle-remoto-infravermelho-wifi-tuya-sensor-temperatura-umidade-alexa/p/MLB29542309",
+  "c": "produtos",
+  "g": "Controle IR/RF",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Controle IR Zigbee EKAZA",
+  "u": "https://shop.ekaza.com.br/products/mini-controle-remoto-universal-inteligente-zigbee-t304z",
+  "c": "produtos",
+  "g": "Controle IR/RF",
+  "n": "Ekaza"
+ },
+ {
+  "t": "Fita LED 24V CCT multitemperatura Brilia",
+  "u": "https://www.andreiluminacao.com.br/fitas/fita-led-cob-multitemperatura-16wm-24v-10mm-ip20-irc90-2700k-6500k-1440lmm-320ledsm-rl-5m-316546-brilia?parceiro=2342",
+  "c": "produtos",
+  "g": "Iluminação",
+  "n": "Andrei Iluminação"
+ },
+ {
+  "t": "Fonte inteligente CCT 24V 220V Zigbee",
+  "u": "https://pt.aliexpress.com/item/1005008778565980.html",
+  "c": "produtos",
+  "g": "Iluminação",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Interruptor ventilador Zigbee DOMETEK",
+  "u": "",
+  "c": "produtos",
+  "g": "Sensores e interruptores",
+  "n": "O link da planilha estava inválido"
+ },
+ {
+  "t": "Sensor touch 127V para espelho",
+  "u": "https://www.mercadolivre.com.br/interruptor-botao-sensor-touch-para-espelho-led-110220v/up/MLBU3304157208?pdp_filters=item_id%3AMLB5504571154",
+  "c": "produtos",
+  "g": "Sensores e interruptores",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Sensor de chuva Zigbee MOES (bateria)",
+  "u": "https://pt.aliexpress.com/item/1005010435058367.html",
+  "c": "produtos",
+  "g": "Sensores e interruptores",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Sensor mmWave 24G Zigbee de embutir",
+  "u": "https://s.click.aliexpress.com/e/_c3fjo22V",
+  "c": "produtos",
+  "g": "Sensores e interruptores",
+  "n": "AliExpress, similar ao da QA"
+ },
+ {
+  "t": "Fechaduras Yale",
+  "u": "https://loja.yale.com.br/fechadura-digital",
+  "c": "produtos",
+  "g": "Fechaduras",
+  "n": "Loja Yale"
+ },
+ {
+  "t": "Fechadura Yale até R$ 1.000 compatível com HA",
+  "u": "https://www.zigbee2mqtt.io/devices/YMC420-W.html",
+  "c": "produtos",
+  "g": "Fechaduras",
+  "n": "Zigbee2MQTT YMC420-W"
+ },
+ {
+  "t": "Motor tubular EMTECO Wi-Fi + RF 110V",
+  "u": "https://mercadolivre.com/sec/2vrmRs1",
+  "c": "produtos",
+  "g": "Cortinas",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Conversor óptico para HDMI",
+  "u": "",
+  "c": "produtos",
+  "g": "Áudio e vídeo",
+  "n": ""
+ },
+ {
+  "t": "Extrator de áudio HDMI óptico RCA",
+  "u": "https://www.audioprime.com.br/hdmi-audio-extractor-4k-60hz-4-4-4-optico-rca-2-0-5-1",
+  "c": "produtos",
+  "g": "Áudio e vídeo",
+  "n": "Audio Prime"
+ },
+ {
+  "t": "Streaming WiiM PRO com Alexa",
+  "u": "https://www.mercadolivre.com.br/receptor-de-audio-wiim-pro-airplay-2-google-cast-wifi-hires-preto/p/MLB2071984353?pdp_filters=item_id%3AMLB4515837041",
+  "c": "produtos",
+  "g": "Áudio e vídeo",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Cabo de áudio Diamond (Renato)",
+  "u": "https://www.mercadolivre.com.br/cabo-para-caixa-acustica-2x15mm-100m-pvc-cristal-bitola-21mm/p/MLB62082262?pdp_filters=item_id%3AMLB6487654522",
+  "c": "produtos",
+  "g": "Áudio e vídeo",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Tablet Android PoE de parede",
+  "u": "https://pt.aliexpress.com/item/1005009216383926.html",
+  "c": "produtos",
+  "g": "Painéis e tablets",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Suporte magnético carregador tablet parede",
+  "u": "https://pt.aliexpress.com/item/1005010613787192.html",
+  "c": "produtos",
+  "g": "Painéis e tablets",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Medidor de energia trifásico Wi-Fi Tuya",
+  "u": "https://pt.aliexpress.com/item/1005008704637807.html",
+  "c": "produtos",
+  "g": "Energia",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Medidor de energia trifásico (versão 2)",
+  "u": "https://pt.aliexpress.com/item/1005008792244813.html",
+  "c": "produtos",
+  "g": "Energia",
+  "n": "AliExpress"
+ },
+ {
+  "t": "Wallbox Wi-Fi compatível com Smart Life",
+  "u": "https://www.mercadolivre.com.br/carregador-carro-eletrico-22kw-32a-wallbox-wifi-tipo-2/up/MLBU3972781590",
+  "c": "produtos",
+  "g": "Energia",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Caixa de passagem 40x40 embutir PVC (hub)",
+  "u": "https://www.mercadolivre.com.br/caixa-de-passagem-41x41cm-branco-embutir/up/MLBU3258017233?pdp_filters=item_id%3AMLB5460451280",
+  "c": "produtos",
+  "g": "Infra e instalação",
+  "n": "Mercado Livre"
+ },
+ {
+  "t": "Bloco de distribuição 0,2 a 4 mm",
+  "u": "https://pt.aliexpress.com/item/1005006254371125.html",
+  "c": "produtos",
+  "g": "Infra e instalação",
+  "n": "AliExpress, parecido com o que o Jaime mostrou"
+ },
+ {
+  "t": "Apresentação arquiteto (preview p/ enviar)",
+  "u": "https://canva.link/9t429fapqfc1icu",
+  "c": "apresentacoes",
+  "g": "Para enviar ao cliente",
+  "n": "Link de visualização que eu mando",
+  "fav": true,
+  "o": 1
+ },
+ {
+  "t": "Apresentação arquiteto (editar)",
+  "u": "https://www.canva.com/design/DAHSLQuc1pY/DnFRrHyHeCxLq1jBPL_UZg/edit",
+  "c": "apresentacoes",
+  "g": "Para enviar ao cliente",
+  "n": "Canva, edição",
+  "o": 2
+ },
+ {
+  "t": "Apresentação proposta (C)",
+  "u": "https://www.canva.com/design/DAHA-eVADKU/Bg5g42MK9rorgZOoFZdxiw/edit",
+  "c": "apresentacoes",
+  "g": "Propostas",
+  "n": "Canva",
+  "fav": true
+ },
+ {
+  "t": "(2026) Apresentação M.O.",
+  "u": "https://www.canva.com/design/DAHQtUn353Q/ic86kMLj49l0p7018FP11A/edit",
+  "c": "apresentacoes",
+  "g": "Propostas",
+  "n": "Canva, mão de obra",
+  "fav": true
+ },
+ {
+  "t": "Orçamento modelo proposta",
+  "u": "https://www.canva.com/design/DAHFVYtdQe0/1UdFqkwfBycaLR8Tb9lI4g/edit",
+  "c": "apresentacoes",
+  "g": "Propostas",
+  "n": "Canva"
+ },
+ {
+  "t": "Orçamento mão de obra proposta",
+  "u": "https://www.canva.com/design/DAHMGqstQoA/XriMgT6uIv0lVgcWo6SYKw/edit",
+  "c": "apresentacoes",
+  "g": "Propostas",
+  "n": "Canva"
+ },
+ {
+  "t": "Primeira reunião",
+  "u": "https://docs.google.com/presentation/d/134U3hOiUk0xtyIvGmEo2krOwb5dEVPq84UdsFU4CB0o/edit?slide=id.g325682cd1d1_0_131#slide=id.g325682cd1d1_0_131",
+  "c": "apresentacoes",
+  "g": "Reuniões",
+  "n": "Google Slides"
+ },
+ {
+  "t": "Referência: capas",
+  "u": "https://docs.google.com/presentation/d/1jeRTfbBqc3jx333kkOeSe8IqaAbnmGqKaVx0VRjtSGw/edit?slide=id.g39f822a2885_0_0#slide=id.g39f822a2885_0_0",
+  "c": "apresentacoes",
+  "g": "Reuniões",
+  "n": "Google Slides"
+ },
+ {
+  "t": "Demonstração app Tholz Basic Smart Pool",
+  "u": "https://youtu.be/dmv722vbplo?t=869",
+  "c": "apresentacoes",
+  "g": "Vídeos de demonstração",
+  "n": "YouTube"
+ },
+ {
+  "t": "Demonstração Echo Show 15",
+  "u": "https://youtu.be/f1NyLsDch-o?t=465",
+  "c": "apresentacoes",
+  "g": "Vídeos de demonstração",
+  "n": "YouTube"
+ },
+ {
+  "t": "Subwoofer em armário e marcenaria",
+  "u": "https://www.youtube.com/shorts/c5gxLyEhh4s",
+  "c": "apresentacoes",
+  "g": "Vídeos de demonstração",
+  "n": "YouTube Shorts"
+ },
+ {
+  "t": "Planilha de orçamento",
+  "u": "https://docs.google.com/spreadsheets/d/1v9HvSRV2iNwGlprNW9YxrghE7dyb0j3Iesa3qjaTWMI/edit?gid=609981696#gid=609981696",
+  "c": "orcamentos",
+  "g": "Orçamento",
+  "n": "",
+  "fav": true
+ },
+ {
+  "t": "Contratos (D4Sign)",
+  "u": "https://secure.d4sign.com.br/login.html",
+  "c": "orcamentos",
+  "g": "Contratos",
+  "n": "",
+  "fav": true
+ },
+ {
+  "t": "Lista de material do cliente",
+  "u": "https://docs.google.com/spreadsheets/d/1IcQTAx-Rnep2DVLFlOTGHtFu7MSl1BYvEZcYq2qe3OM/edit?gid=1000682512#gid=1000682512",
+  "c": "orcamentos",
+  "g": "Listas de material",
+  "n": "",
+  "fav": true
+ },
+ {
+  "t": "Exemplo lista de compras",
+  "u": "https://docs.google.com/spreadsheets/d/1MwZQ-F4jxJQ66VbJ3Kr3nEMFoUEASQGhcP-gaJQkuXQ/edit?gid=598056522#gid=598056522",
+  "c": "orcamentos",
+  "g": "Listas de material",
+  "n": ""
+ },
+ {
+  "t": "Lista REF",
+  "u": "https://docs.google.com/spreadsheets/d/1be-Arm_NDce930BZ6T9vydSt0w85hYYhJDO__evdMvA/edit?gid=11409845#gid=11409845&fvid=1984331453",
+  "c": "orcamentos",
+  "g": "Listas de material",
+  "n": ""
+ },
+ {
+  "t": "Cálculo de material",
+  "u": "https://docs.google.com/spreadsheets/d/17wCgY5xP5HyDew6wf2jnNNBu1JDX48aKTpv7PDj6860/edit?gid=662319318#gid=662319318",
+  "c": "orcamentos",
+  "g": "Listas de material",
+  "n": ""
+ },
+ {
+  "t": "Cálculo de material Controlart",
+  "u": "https://docs.google.com/spreadsheets/d/1-UmW7tMXd9cvYEOhbxU-0jJmeJ2zYneORqiALGnVYZc/edit?gid=662319318#gid=662319318",
+  "c": "orcamentos",
+  "g": "Listas de material",
+  "n": ""
+ },
+ {
+  "t": "Calculadora de som",
+  "u": "https://docs.google.com/spreadsheets/d/1qnQ6R6pmF7Xix8iORBEn199loYpD6N-u/edit?gid=1754073666#gid=1754073666",
+  "c": "calculadoras",
+  "g": "",
+  "n": ""
+ },
+ {
+  "t": "Calculadora de conduíte",
+  "u": "https://docs.google.com/spreadsheets/d/1mT2xBNtE5iibBtl1QPjwiRkl-q3lDq4MytJNXeBPrqM/edit?gid=115410767#gid=115410767",
+  "c": "calculadoras",
+  "g": "",
+  "n": ""
+ },
+ {
+  "t": "Dimensionamento elétrico",
+  "u": "https://docs.google.com/spreadsheets/d/1tS7wGPUqf2F-1q6Td7ZdzuTPJSMGsLkVY0MJPyGgOo4/edit?gid=453426497#gid=453426497",
+  "c": "calculadoras",
+  "g": "",
+  "n": ""
+ },
+ {
+  "t": "Capacidade de HD para CFTV",
+  "u": "https://www.westerndigital.com/pt-br/tools/surveillance-capacity-calculator",
+  "c": "calculadoras",
+  "g": "",
+  "n": "Western Digital"
+ },
+ {
+  "t": "Distância projetor x tela",
+  "u": "https://www.projectorcentral.com/projection-calculator-pro.cfm",
+  "c": "calculadoras",
+  "g": "",
+  "n": "Projector Central"
+ },
+ {
+  "t": "Loja Quero Automação",
+  "u": "https://store.queroautomacao.com.br/",
+  "c": "fornecedores",
+  "g": "Automação",
+  "n": ""
+ },
+ {
+  "t": "Flex Automation (produtos)",
+  "u": "https://flexautomation.com.br/produtos",
+  "c": "fornecedores",
+  "g": "Automação",
+  "n": ""
+ },
+ {
+  "t": "Plataformas compatíveis com HA (LNP)",
+  "u": "https://portal.lnpbr.com.br/",
+  "c": "fornecedores",
+  "g": "Automação",
+  "n": ""
+ },
+ {
+  "t": "Tabela FJ Distribuidora (áudio)",
+  "u": "https://www.dropbox.com/scl/fo/l2cfj4hrijnhx8a2e0nrv/AHyLeqES7ZzOY4AMUQxDcn8?rlkey=8gi15hagbiyntn6gjanr1xwpr&dl=0",
+  "c": "fornecedores",
+  "g": "Áudio",
+  "n": "Dropbox"
+ },
+ {
+  "t": "Laydner",
+  "u": "https://laydner.com/",
+  "c": "fornecedores",
+  "g": "Revendas Brilia",
+  "n": ""
+ },
+ {
+  "t": "Ferreira Costa",
+  "u": "https://ferreiracosta.com/",
+  "c": "fornecedores",
+  "g": "Revendas Brilia",
+  "n": ""
+ },
+ {
+  "t": "Atacado da Construção",
+  "u": "https://atacadodaconstrucao.com.br/",
+  "c": "fornecedores",
+  "g": "Revendas Brilia",
+  "n": ""
+ },
+ {
+  "t": "DH LED (loja Mercado Livre)",
+  "u": "https://www.mercadolivre.com.br/loja/dh-led",
+  "c": "fornecedores",
+  "g": "Revendas Brilia",
+  "n": ""
+ },
+ {
+  "t": "DH LED (site)",
+  "u": "https://www.dhled.com.br/",
+  "c": "fornecedores",
+  "g": "Revendas Brilia",
+  "n": "WhatsApp (15) 3251-4428"
+ },
+ {
+  "t": "Marcas de fontes",
+  "u": "",
+  "c": "fornecedores",
+  "g": "Iluminação",
+  "n": "Gaya, Stella, Blumenau, Nordecor, Astraled, Philips"
+ },
+ {
+  "t": "Planilha de eletricistas na região",
+  "u": "https://docs.google.com/spreadsheets/d/1iWyvjHpeM-4aI4sJ9kAXmOg-TJlcBFdb-NbUdcJ4qKA/edit?gid=0#gid=0",
+  "c": "fornecedores",
+  "g": "Mão de obra",
+  "n": ""
+ },
+ {
+  "t": "Controle financeiro LT",
+  "u": "https://docs.google.com/spreadsheets/d/1_wiYd6nUtk09klfcq8LWV0VhYgV-GLAvZSKUJHqHF-M/edit?gid=1667770723#gid=1667770723",
+  "c": "gestao",
+  "g": "Finanças",
+  "n": ""
+ },
+ {
+  "t": "C.F. Legião Tech",
+  "u": "https://docs.google.com/spreadsheets/d/1s83CZ2dozKyiygdjinZPIjFiSRbzrawkM3oiTtRG3FA/edit?gid=0#gid=0",
+  "c": "gestao",
+  "g": "Finanças",
+  "n": "",
+  "fav": true
+ },
+ {
+  "t": "C.F. Pessoal",
+  "u": "https://docs.google.com/spreadsheets/d/1c8i2Gd_aZg8Ogz8ONps9FPzPUR-YiUs0lJVshcZ4T1g/edit?gid=0#gid=0",
+  "c": "gestao",
+  "g": "Finanças",
+  "n": "",
+  "fav": true
+ },
+ {
+  "t": "C.F. Casal",
+  "u": "https://docs.google.com/spreadsheets/d/1yUPEndP5DUGQ9R9VXyeE7FesOjTGw8OusMgnrFh-Wkw/edit?gid=0#gid=0",
+  "c": "gestao",
+  "g": "Finanças",
+  "n": "",
+  "fav": true
+ },
+ {
+  "t": "Kommo (CRM)",
+  "u": "https://henriquerrangel.kommo.com/home/",
+  "c": "gestao",
+  "g": "Vendas",
+  "n": ""
+ },
+ {
+  "t": "Plano de ação 90 dias",
+  "u": "https://docs.google.com/spreadsheets/d/19_XqvNZa4ig5sFW2N8NbSlRHKIA_pIwmkv39b448Nx8/edit?gid=1247643973#gid=1247643973",
+  "c": "gestao",
+  "g": "Planejamento",
+  "n": ""
+ },
+ {
+  "t": "Anotações de negócios",
+  "u": "https://docs.google.com/document/d/1uuxgnRGxJX1CJwA-P_1_nw75zPkDfy4bywwuzi5Yo-o/edit?hl=pt-br&tab=t.0",
+  "c": "gestao",
+  "g": "Planejamento",
+  "n": ""
+ },
+ {
+  "t": "E-mail HostGator",
+  "u": "https://br884.hostgator.com.br:2096/",
+  "c": "gestao",
+  "g": "E-mail",
+  "n": "Webmail",
+  "fav": true
+ },
+ {
+  "t": "Controle de conteúdo 2026",
+  "u": "https://www.notion.so/c8ea412668d44423a7aa6ddcb2aa9e20?v=2df2bb66e08e8079bda8000c8ce04ecd",
+  "c": "conteudo",
+  "g": "Conteúdo",
+  "n": "Notion"
+ },
+ {
+  "t": "Classificação de conteúdo",
+  "u": "https://docs.google.com/spreadsheets/d/1_QoPWyqn4B868WILfDCHaoJgepIZLdh5vFqk0cLrf2Y/edit?gid=0#gid=0",
+  "c": "conteudo",
+  "g": "Conteúdo",
+  "n": ""
+ },
+ {
+  "t": "Histórias",
+  "u": "https://docs.google.com/spreadsheets/d/1_FL-FAE9wBOwPaFN1F9DQgT5JE8ZVGLQ-OwOsxE7rrU/edit?gid=445543424#gid=445543424",
+  "c": "conteudo",
+  "g": "Conteúdo",
+  "n": ""
+ },
+ {
+  "t": "Anúncios 2026",
+  "u": "https://docs.google.com/document/d/1Q0C6rGLtceSURZBL2D1U_amv-uG1IzSIPrtSEbQC5zc/edit?tab=t.0",
+  "c": "conteudo",
+  "g": "Anúncios",
+  "n": ""
+ },
+ {
+  "t": "Criador de roteiro de anúncios (GPT)",
+  "u": "https://chatgpt.com/g/g-6796a3cb49a48191861af9589d24456c-desafio-criador-de-roteiro-de-anuncios",
+  "c": "conteudo",
+  "g": "Anúncios",
+  "n": "ChatGPT"
+ },
+ {
+  "t": "Diagnóstico de tráfego local",
+  "u": "https://diagnostico-ng-local.lovable.app/",
+  "c": "conteudo",
+  "g": "Anúncios",
+  "n": "Lovable"
+ },
+ {
+  "t": "Pesquisa de empatia",
+  "u": "https://docs.google.com/document/d/1zQPh2f8lUQvL9Xj8ZApw1hLfEyxeNT33MmDndyreN9o/edit?tab=t.0",
+  "c": "conteudo",
+  "g": "Público e persona",
+  "n": ""
+ },
+ {
+  "t": "Estudo de persona (GPT)",
+  "u": "https://chatgpt.com/g/g-675c22667b608191b28390202d04a334-desafio-estudo-de-persona",
+  "c": "conteudo",
+  "g": "Público e persona",
+  "n": "ChatGPT"
+ },
+ {
+  "t": "Extrator de estrutura (GPT)",
+  "u": "https://chatgpt.com/g/g-6994974141108191b602ba08bc14e7ac-subido-ia-extrator-de-estrutura",
+  "c": "conteudo",
+  "g": "Público e persona",
+  "n": "ChatGPT"
+ },
+ {
+  "t": "Quero Automação (Hotmart)",
+  "u": "https://hotmart.com/pt-br/club/queroautomacao/products/3647771?access_source=hub_purchase_product_card",
+  "c": "estudos",
+  "g": "Cursos",
+  "n": ""
+ },
+ {
+  "t": "Casa Inteligente Academy",
+  "u": "https://casainteligenteacademy.memberclass.com.br/login",
+  "c": "estudos",
+  "g": "Cursos",
+  "n": "Área de membros"
+ },
+ {
+  "t": "Nutror (Eduzz)",
+  "u": "https://app.nutror.com/resumo",
+  "c": "estudos",
+  "g": "Cursos",
+  "n": ""
+ },
+ {
+  "t": "Curso de áudio Denio Costa",
+  "u": "https://hotmart.com/pt-br/marketplace/produtos/curso-de-audio-modulo-i-denio/E20246482C",
+  "c": "estudos",
+  "g": "Cursos",
+  "n": "Hotmart"
+ },
+ {
+  "t": "Ubiquiti (antigo)",
+  "u": "https://www.youtube.com/playlist?list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW",
+  "c": "estudos",
+  "g": "Vídeos e referências",
+  "n": "Playlist YouTube"
+ },
+ {
+  "t": "Vídeo do Leandro: suporte e adaptação 4x2/4x4",
+  "u": "https://www.youtube.com/watch?v=YldW2VgpG8o",
+  "c": "estudos",
+  "g": "Vídeos e referências",
+  "n": "YouTube"
+ },
+ {
+  "t": "Manual da Alexa",
+  "u": "https://docs.google.com/spreadsheets/d/1AUZ7dIARjsvrKRYAF0Kke44babeyymUUKfHh0HeecXY/edit",
+  "c": "estudos",
+  "g": "Manuais",
+  "n": ""
+ },
+ {
+  "t": "Atalhos do Trello",
+  "u": "https://trello.com/shortcuts",
+  "c": "estudos",
+  "g": "Manuais",
+  "n": ""
+ }
+]
